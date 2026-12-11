@@ -1,6 +1,6 @@
 cask "detour" do
-  version "0.7.0"
-  sha256 "74cf95abaac4e07155cd7b8f2dad074b140b91a8cb8660597169e5128e950152"
+  version "0.7.2"
+  sha256 "8522973a0b913fd1ba6952c8b91165efbd018ff4add75a4fac051037c703eac9"
 
   url "https://github.com/INotSleep/Detour/releases/download/v#{version}/Detour_#{version}_universal.dmg"
   name "Detour"
